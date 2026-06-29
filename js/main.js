@@ -96,9 +96,9 @@
              mobileMenuHide();
         });
 
-
-    // On Document Load
-    $(document).on('ready', function() {
+    // On Document Load
+
+    $(document).ready(function() {
         // Initialize Portfolio grid
         var $portfolio_container = $(".portfolio-grid");
         $portfolio_container.imagesLoaded(function () {
